@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MyProfileAhmadNofalHW2</string>
+
+    <string name="name_demo">Sual goodman</string>
+    <string name="location_demo">Haret Al Dabi</string>
+
+    <string name="balance">Balance</string>
+    <string name="orders">Orders</string>
+    <string name="total_spent">Total Spent</string>
+
+    <string name="personal_information">Personal Information</string>
+    <string name="your_order">Your Order</string>
+    <string name="your_favourites">Your Favourites</string>
+    <string name="payment">Payment</string>
+    <string name="recommended_shops">Recommended Shops</string>
+    <string name="nearest_shops">Nearest Shops</string>
+    <string name="logout">Logout</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_edit">Edit</string>
+
+    <string name="cd_home">Home</string>
+    <string name="cd_notify">Notifications</string>
+    <string name="cd_cart">Cart</string>
+    <string name="cd_profile">Profile</string>
+</resources>
